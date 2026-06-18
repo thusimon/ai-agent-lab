@@ -1,0 +1,3 @@
+Buy milk
+Learn MCP
+Learn tool calling
